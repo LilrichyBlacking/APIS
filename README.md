@@ -29,3 +29,9 @@ Do not commit real student names, IDs, scores, CSV exports, JSON backups, creden
 
 ## Automated checks
 GitHub Actions runs `node scripts/validate.js` on pushes and pull requests to `main`. The check validates the inline application JavaScript syntax and confirms that key APIS rule implementations remain present.
+
+
+## GitHub Pages deployment
+A deployment workflow is included at `.github/workflows/deploy-pages.yml`. The first deployment is blocked until GitHub Pages is enabled for this repository. A repository owner must open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. After that, pushes to `main` will deploy the site automatically.
+
+The current app is a browser-local prototype. Publishing it does not create a shared database or secure director login. Use demonstration data only until a protected backend and authenticated access are implemented.
