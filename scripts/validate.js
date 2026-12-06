@@ -29,7 +29,7 @@ const required = [
   "Arts", "Engineering Science", "Medical Science", "Commercial",
   "assessmentAverages", "groups.size>=3", "x.count>=3",
   "archiveId", "history.push", "function parseCSV",
-  "score>mx", "maxScore"
+  "sc>mx", "maxScore"
 ];
 const missing = required.filter((token) => !html.includes(token));
 if (missing.length) {
