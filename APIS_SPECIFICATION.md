@@ -29,8 +29,9 @@
 
 ## 4. Calculations
 - Convert each raw score to percentage: (raw score / maximum score) × 100.
-- Each valid assessment percentage has equal weight.
-- Overall student average is the arithmetic mean of all valid assessment percentages across subjects/results, following the institution's confirmed assessment-counting rule: one assessment event counts once for eligibility, even if multiple subjects are taken in that event.
+- First calculate the mean of a student's valid subject percentages within each assessment event. That event-level mean is the student's percentage for that assessment.
+- Overall student average is the arithmetic mean of the student's event-level assessment percentages. Each assessment event therefore has equal weight, even when assessments contain different numbers of subjects.
+- Subject average is calculated separately as the arithmetic mean of that student's valid percentages in the subject across distinct assessment events.
 - Assessment count is the number of distinct assessment events in which the student has at least one valid result.
 - Department average is the arithmetic mean of eligible students' overall averages.
 - Preserve full precision for calculations and tie comparisons; display averages to two decimal places.
