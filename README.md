@@ -25,3 +25,7 @@ Do not commit real student names, IDs, scores, CSV exports, JSON backups, creden
 - Append-only assessment imports with explicit correction workflows
 - PDF report generation
 - Secure backup and restore procedures
+
+
+## Automated checks
+GitHub Actions runs `node scripts/validate.js` on pushes and pull requests to `main`. The check validates the inline application JavaScript syntax and confirms that key APIS rule implementations remain present.
