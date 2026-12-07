@@ -1,8 +1,6 @@
 name: Deploy APIS to GitHub Pages
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -18,7 +16,7 @@ jobs:
   deploy:
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: https://lilrichyblacking.github.io/APIS/
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
